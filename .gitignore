@@ -1,0 +1,6 @@
+__pycache__/
+cache/
+trim_runs/
+output/sim_*.npz
+output/endpoint_*.npz
+.DS_Store

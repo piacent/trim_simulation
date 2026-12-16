@@ -1,0 +1,21 @@
+written fig_L_Evis.pdf and fig_L_Evis.png
+
+1) selected events: interaction point above the chip, visible energy of at least 35 keVee
+  H   342262
+  He  360054
+  C   550752
+  O   544629
+
+2) smallest highest-density region containing each event, at the centre of its length range (percent; up to 95 = inside the 95% region)
+  H   a:  92.5  b:  86.2  c:  82.9  d:  85.7  e:  17.9  f:  29.2   | length range touches the 95% region: a b c d e f
+  He  a: 100.0  b:  85.4  c:  99.7  d: 100.0  e: 100.0  f: 100.0   | length range touches the 95% region: b
+  C   a: 100.0  b:  99.9  c: 100.0  d: 100.0  e: 100.0  f: 100.0   | length range touches the 95% region: 
+  O   a: 100.0  b: 100.0  c: 100.0  d: 100.0  e: 100.0  f: 100.0   | length range touches the 95% region: 
+
+3) rescaling of the simulated visible energies, E_vis -> kappa * E_vis (selection kappa * E_vis >= 35 keVee, same bins):
+   values of kappa for which the length range of the event touches the 95% region of the species
+   (kappa from 0.05 to 2.0 in steps of 0.01; a value is skipped if fewer than 2000 events pass the selection)
+  H   a: 0.70-2.00    b: 0.64-2.00    c: 0.71-2.00    d: 0.56-2.00    e: 0.12-1.82    f: 0.14-1.97   
+  He  a: 0.23-0.32    b: 0.34-1.23    c: 0.31-0.74    d: 0.20-0.34    e: 0.06-0.11    f: 0.07-0.12   
+  C   a: never        b: 0.36-0.54    c: never        d: never        e: never        f: never       
+  O   a: never        b: never        c: never        d: never        e: never        f: never       
